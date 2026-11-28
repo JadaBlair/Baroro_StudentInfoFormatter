@@ -1,0 +1,17 @@
+first_name = input("Enter first name: ").strip()
+last_name = input("Enter last name: ").strip()
+section = input("Enter section: ").strip()
+favorite_subject = input("Enter favorite subject: ").strip()
+
+full_name = (first_name + " " + last_name).title()
+name_code = full_name.upper()
+section_upper = section.upper()
+subject_proper = favorite_subject.title()
+character_count = len(full_name)
+
+print("\nFormatted Output:")
+print("Name:", full_name)
+print("Name Code:", name_code)
+print("Section:", section_upper)
+print("Favorite Subject:", subject_proper)
+print("Character Count:", character_count)
